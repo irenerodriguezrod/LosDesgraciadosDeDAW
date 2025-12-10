@@ -1,0 +1,277 @@
+/* ================================================= */
+/* 1. Variables y Reset Básico (MODERNO/PASTEL) */
+/* ================================================= */
+
+:root {
+    /* Paleta de colores Pastel */
+    --color-azul-claro: #A2D5CF;      /* Azul Pastel (Principal) */
+    --color-rosa-claro: #FFADAD;         /* Rosa Pastel (Acento/Botón) */
+    --color-verde-claro: #C5E99B;        /* Verde Pastel (Acento Secundario) */
+    
+    /* Colores de Legibilidad */
+    --color-fondo: #FDFDFD;             /* Fondo muy limpio */
+    --color-texto-oscuro: #264653;        /* Azul Oscuro (ÚNICO color de texto para contraste) */
+}
+
+/* Base Global y Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto-oscuro);
+    line-height: 1.6;
+}
+
+main {
+    padding: 50px 5%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--color-azul-claro); 
+    color: var(--color-texto-oscuro); 
+    text-align: center;
+}
+
+/* Línea divisoria */
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #E0E0E0;
+    margin: 40px 0;
+}
+
+/* ================================================= */
+/* 2. Header (Encabezado) */
+/* ================================================= */
+
+header {
+    background-color: var(--color-azul-claro); /* Fondo Azul Pastel */
+    padding: 40px 5%;
+    text-align: center;
+    border-bottom: 5px solid var(--color-rosa-claro); /* Borde de acento Rosa Pastel */
+}
+
+header h1 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 3.5rem;
+    color: var(--color-texto-oscuro); 
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--color-texto-oscuro);
+}
+
+/* ================================================= */
+/* 3. Sección "Nosotros" (Tarjetas de Colaboradores) */
+/* ================================================= */
+
+section:nth-child(1) h2 {
+    /* El encabezado de Perfiles usa el Rosa Pastel para el borde */
+    border-bottom-color: var(--color-rosa-claro);
+}
+
+.colaboradores {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* Estilo Base de las Tarjetas */
+.colaborador {
+    flex: 1;
+    padding: 30px;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #E0E0E0; 
+    text-align: left;
+}
+
+.colaborador:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.colaborador h3 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+    color: var(--color-texto-oscuro);
+}
+
+/* Estilos Específicos (acentos de color en bordes) */
+.colaborador.irene {
+    border-left: 5px solid var(--color-azul-claro);
+}
+
+.colaborador.victor {
+    border-left: 5px solid var(--color-verde-claro);
+}
+
+.colaborador .rol {
+    /* Rol en Rosa Pastel */
+    font-style: italic;
+    color: var(--color-rosa-claro); 
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.colaborador p {
+    margin-bottom: 25px;
+}
+
+/* Botón de Perfil (Principal) */
+.btn-perfil {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: var(--color-rosa-claro); /* Botón en Rosa Pastel */
+    color: var(--color-texto-oscuro);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s;
+    border: none;
+}
+
+.btn-perfil:hover {
+    background-color: #F08E8E; /* Tono ligeramente más oscuro al pasar el ratón */
+}
+
+/* ================================================= */
+/* 4. Sección Viajes */
+/* ================================================= */
+
+#viajes {
+    padding: 40px 0;
+    text-align: center;
+}
+
+#viajes h2 {
+    border-bottom-color: var(--color-verde-claro); /* Borde Verde Pastel */
+}
+
+.viajes-intro {
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.viajes-caja {
+    background-color: var(--color-verde-claro); /* Fondo Verde Pastel */
+    color: var(--color-texto-oscuro);
+    max-width: 600px;
+    margin: 30px auto 30px;
+    padding: 20px;
+    border-radius: 5px;
+    font-weight: 700;
+}
+
+.btn-secundario {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 2px solid var(--color-rosa-claro);
+    color: var(--color-texto-oscuro);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: all 0.3s;
+}
+
+.btn-secundario:hover {
+    background-color: var(--color-rosa-claro);
+}
+
+/* ================================================= */
+/* 5. Sección Contacto y Formulario */
+/* ================================================= */
+
+#contacto {
+    padding: 40px 0;
+    text-align: center;
+}
+
+#contacto h2 {
+    border-bottom-color: var(--color-rosa-claro); /* Borde Rosa Pastel */
+}
+
+.contacto-intro {
+    margin-bottom: 30px;
+}
+
+.contacto-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--color-azul-claro); /* Fondo Azul Pastel */
+    border-radius: 8px;
+}
+
+.contacto-form input[type="text"],
+.contacto-form input[type="email"],
+.contacto-form textarea {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.contacto-form textarea {
+    resize: vertical;
+}
+
+.btn-submit {
+    /* Mismo estilo que el botón principal, usando Rosa Pastel */
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: var(--color-rosa-claro); 
+    color: var(--color-texto-oscuro);
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #F08E8E;
+}
+
+
+/* ================================================= */
+/* 6. Footer y Responsive */
+/* ================================================= */
+
+footer {
+    background-color: var(--color-texto-oscuro);
+    color: var(--color-azul-claro);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+    margin-top: 50px;
+}
+
+/* Media Query (Diseño responsivo para móviles) */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2.5rem;
+    }
+    .colaboradores {
+        flex-direction: column;
+    }
+}
